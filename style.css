@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: radial-gradient(circle, #0d0d0d, #1a1a1a);
+  color: white;
+  overflow-x: hidden;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.universe {
+  height: 300px;
+  margin: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+.universe:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.universe-1 { background: linear-gradient(135deg, #ff0000, #0000ff); }
+.universe-2 { background: linear-gradient(135deg, #ff00ff, #6600cc); }
+.universe-3 { background: linear-gradient(135deg, #00ffcc, #0066ff); }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
